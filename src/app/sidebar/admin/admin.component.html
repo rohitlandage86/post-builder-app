@@ -1,0 +1,34 @@
+<div class="container-fuild main-content">
+  <div class="row h-100 m-0 p-0">
+    <div class="side-bar">
+      <div>
+        <img class="logo p-3" src="assets/images/logo/FCID-logo" alt="Post Builder" />
+      </div>
+      <div class="menu">
+        <ul class="nav" id="accordionExample">
+          <hr class="text-primary" />
+          <li class="nav-item" routerLinkActive="active"
+            [routerLink]="[   '/admin',   { outlets: { admin_menu: 'admin-dashboard' } }]">
+            <i class="bi bi-grid"></i>
+            Dashboard
+          </li>
+          <li class="nav-item cursor-pointer" routerLinkActive="active"
+            [routerLink]="[   '/admin',   { outlets: { admin_menu: 'post' } }]">
+            <i class="bi bi-building"></i>
+            Post
+          </li>
+          <li class="nav-item cursor-pointer" routerLink="/" routerLinkActive="sub-active"
+            [routerLinkActiveOptions]="{ exact: true }">
+            <i class="bi bi-box-arrow-left "></i>
+            Logout
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="body">
+      <div class="body-container">
+        <router-outlet name="admin_menu"></router-outlet>
+      </div>
+    </div>
+  </div>
+</div>

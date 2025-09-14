@@ -1,0 +1,291 @@
+/* You can add global styles to this file, and also import other style files */
+* {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+}
+
+html,
+body {
+        height: 100%;
+        background: #F8F9FA;
+        font-size: 90%;
+        background-color: #f0f1f7;
+}
+
+.text-underline {
+        text-decoration: underline;
+        color: #27787F;
+}
+
+.form-group {
+        margin: 0.3rem 0rem;
+
+        input,
+        textarea,
+        mat-select {
+                border: 1px solid #27787f38 !important;
+                font-size: 14px !important;
+        }
+
+        input:focus,
+        textarea:focus,
+        mat-select:focus {
+                background-color: #F8F9FA;
+                border-color: #27787F;
+                outline: 0;
+                box-shadow: unset
+        }
+
+        .mat-mdc-option {
+
+                min-height: 30px !important;
+        }
+}
+
+.form-control-sm {
+        height: 30.9px !important;
+        font-size: 0.875rem !important;
+}
+
+.form-check {
+        margin: 0.3rem 0rem;
+
+        input {
+                border: 1px solid #27787f38 !important;
+                font-size: 14px !important;
+        }
+}
+
+.password-group {
+        position: relative;
+
+        .password-icon {
+                position: relative;
+                top: -26px;
+                left: 90%;
+
+        }
+
+        .error-message {
+                position: relative;
+                top: -20px;
+        }
+}
+
+.mat-mdc-option .mdc-list-item__primary-text {
+        font-size: 14px !important;
+}
+
+.pointer {
+        cursor: pointer;
+}
+
+.password-icon {
+        cursor: pointer;
+}
+
+.header {
+        color: #27787F;
+        font-size: 18px;
+        font-weight: 550 !important;
+}
+
+.search-content {
+        position: relative;
+}
+
+.search-input {
+        width: 35%;
+        border: 1px solid #d2d2d2;
+        border-radius: 5px;
+        padding-left: 35px;
+}
+
+.searching-icon {
+        position: relative;
+        border-right: 0px;
+        left: 25px;
+}
+
+.search-input:focus {
+        outline: none;
+}
+
+.border {
+        border: 1px solid #27787f38 !important;
+        border-radius: 5px;
+}
+
+//text
+.text-primary {
+        color: #27787F !important;
+}
+
+.text-danger {
+        color: #b00 !important;
+}
+
+.text-secondary {
+        color: #6c757d !important
+}
+.text-blue {
+        color: #0000FF;
+}
+
+//button
+.btn {
+        // display: flow-root;
+        align-items: center;
+        padding: 5px 10px;
+
+        .bi::before,
+        [class^=bi-]::before,
+        [class*=" bi-"]::before {
+                font-size: 1rem !important;
+                font-weight: 900 !important;
+                padding-right: 5px;
+        }
+}
+
+.btn-primary {
+        background-color: #27787F;
+        border: 1px solid #27787F !important;
+}
+
+.btn-danger {
+        background-color: #b00 !important;
+        border: 1px solid #b00 !important;
+}
+
+.btn-success {
+        background-color: green !important;
+        border: 1px solid green !important;
+}
+
+.btn-secondary {
+        background-color: #6c757d !important;
+        border: 1px solid #6c757d !important;
+}
+
+//button hover
+.btn-primary:hover {
+        background-color: #27787F;
+}
+
+.btn-danger:hover {
+        background-color: #b00 !important;
+}
+
+.btn-success:hover {
+        background-color: green !important;
+}
+
+.btn-secondary:hover {
+        background-color: #6c757d !important;
+}
+
+//button focus
+.btn-primary:focus {
+        color: #27787F !important;
+        background-color: #FFFF !important;
+        border: 1px solid #27787F !important;
+}
+
+.btn-danger:focus {
+        color: #b00 !important;
+        background-color: #FFFF !important;
+        border: 1px solid #b00 !important;
+}
+
+.btn-success:focus {
+        color: green !important;
+        background-color: #FFFF !important;
+        border: 1px solid green !important;
+}
+
+.bt.secondary:focus {
+        color: #6c757d !important;
+        background-color: #FFFF;
+        border: 1px solid #6c757d !important;
+}
+
+//background
+.bg-primary {
+        background-color: #27787F;
+}
+
+.bg-danger {
+        background-color: #b00 !important;
+}
+
+.bg-secondary {
+        background-color: #6c757d !important;
+}
+
+//table
+td {
+        i {
+                font-size: 1.3rem;
+        }
+}
+
+.form-control.is-invalid {
+        border-color: #b00 !important;
+}
+
+small {
+        font-size: .83em !important;
+}
+
+small .error-icon {
+        // content: url(assets/images/icon/icon-warning-error.svg);
+        background-repeat: no-repeat;
+}
+
+.view-text {
+        margin-bottom: 20px;
+
+        b {
+                font-size: 15px;
+                font-weight: 550;
+        }
+}
+
+.bi {
+        cursor: pointer;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+}
+
+.dialog-scroll {
+        overflow-y: scroll;
+        max-height: 70vh;
+}
+
+.w-10 {
+        min-width: 115px;
+}
+
+.accordion {
+        --bs-accordion-active-bg: #f0f1f7;
+}
+
+.accordion-button:focus {
+        box-shadow: unset;
+}
+//print content hidden
+.print-hidden {
+  position: absolute;
+  left: -9999px;
+}
+.section-body{
+   background: rgb(237 242 250) !important;
+}

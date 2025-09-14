@@ -1,0 +1,31 @@
+.image-container {
+    position: relative;
+    display: inline-block;
+}
+
+.bg-image {
+    width: 800px;
+    /* adjust as needed */
+    height: 600px;
+}
+
+.overlay-company-text {
+    position: absolute;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px black;
+    cursor: move;
+    border-style: dotted;
+    padding: 5px;
+}
+.overlay-address-text {
+    position: absolute;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px black;
+    cursor: move;
+    border-style: dotted;
+    padding: 5px;
+}

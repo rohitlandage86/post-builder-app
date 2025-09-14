@@ -1,0 +1,79 @@
+<div class="container-fluid p-0">
+    <div class="row justify-content-center mx-3">
+        <div class="col-md-12 m-3 ">
+            <div class="card my-3 p-2">
+                <div class="d-flex align-items-center justify-content-between p-2">
+                    <div class="header">Posts</div>
+                    <div class="col-md-9 d-flex align-items-center justify-content-end search-content">
+                        <i class="bi bi-search searching-icon"></i>
+                        <input type="search" placeholder="Search here..." aria-label="Search"
+                            class="search-input form-control "  #searchInput [formControl]="searchControl" >
+                    </div>
+                </div>
+            </div>
+            <div class="card px-3 ">
+                <div class="card-header bg-white d-flex justify-content-end gap-3 p-3">
+                    <button type="button" class="btn btn-sm btn-primary"[routerLink]="[   '/admin',   { outlets: { admin_menu: 'add-post' } }]">
+                        <i class="bi bi-plus"></i>
+                        Add
+                    </button>
+                    <button class="btn btn-sm btn-success" (click)="download()">
+                        <i class="bi bi-download"></i>
+                        Download
+                    </button>
+                </div>
+                <div class="card-body">
+                    <div class="col-md-12">
+                        <div class="table-responsive">
+                            <table class="table table-hover">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th scope="col">Sr.No</th>
+                                        <th scope="col">Name</th>
+                                        <th scope="col">Description</th>
+                                        <!-- <th scope="col"class="text-center">Status</th> -->
+                                        <th scope="col"class="text-center">Status</th>
+                                        <th scope="col" class="text-center">View</th>
+                                        <th scope="col"class="text-center">Edit</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="body-data">
+                                    <tr *ngFor="let item of allAuditStatussList; let i = index">
+                                        <td class="">{{ i + 1 }}</td>
+                                        <td>{{ item.audit_status_name| titlecase }}</td>
+                                        <td> {{ item.description | titlecase }}</td>
+                                        <!-- <td class="text-center">
+                                            {{ item.status == 1 ? "Activated" : "Deactivated" }}
+                                        </td> -->
+                                        <td class="text-center">
+                                            <!-- <mat-slide-toggle (change)="changeEvent($event, item.audit_status_id)"
+                                                class="example-margin small-toggle cursor-pointer"
+                                                [checked]="item.status == true">
+                                            </mat-slide-toggle> -->
+                                        </td>
+                                        <td class="text-center"> 
+                                            <i class="bi bi-eye-fill" (click)="openViewDialog(item)"></i>
+                                        </td>
+                                        <td class="text-center">
+                                            <i class="bi bi-pencil-square" (click)="openDialog(item)"></i>
+                                        </td>
+                                    </tr>
+                                    <tr class="fw-bold text-center" *ngIf="allAuditStatussList.length === 0">
+                                        <td colspan="10" class="text-danger">No Data Available</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <!-- <div class="col-md-12">
+                                <mat-paginator [length]="total" [pageSize]="perPage"
+                                    [pageSizeOptions]="[5, 10, 25, 100]" aria-label="Select page"
+                                    [showFirstLastButtons]="true" (page)="onPageChange($event)">
+                                </mat-paginator>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

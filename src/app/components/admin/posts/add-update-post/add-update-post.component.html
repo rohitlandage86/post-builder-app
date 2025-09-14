@@ -1,0 +1,69 @@
+<div class="container-fluid p-0">
+  <div class="row p-0 m-0">
+    <div class="col-md-10 p-0 m-3">
+      <div class="card p-3 m-3">
+        <div class="header">{{ isEdit ? "Edit" : "Add" }} Post</div>
+        <div class="card-body border mt-3">
+          <form [formGroup]="form">
+            <div class="row">
+              <!-- File Upload -->
+              <div class="col-md-4">
+                <div class="form-group">
+                  <label>File Upload</label>
+                  <input type="file" formControlName="templet_image" class="form-control" (change)="onFileSelected($event)"
+                    [ngClass]="{'is-invalid': control['templet_image'].invalid && (control['templet_image'].dirty || control['templet_image'].touched)}">
+                  <div class="error-message">
+                    <small
+                      *ngIf="control['templet_image'].invalid && (control['templet_image'].dirty || control['templet_image'].touched)"
+                      class="text-danger">
+                      Temple image is required.
+                    </small>
+                  </div>
+                </div>
+              </div>
+
+
+
+              <div class="image-container">
+                <img [src]="previewUrl" alt="Background" class="bg-image" />
+                <div class="overlay-company-text " cdkDrag
+                  [cdkDragFreeDragPosition]="{x: form.value.companyNameX, y: form.value.companyNameY}"
+                  (cdkDragEnded)="onDragEnd($event, 'company')"> {{ form.value.companyName || 'Your Company Name' }}
+                </div>
+                <div class="overlay-address-text " cdkDrag
+                  [cdkDragFreeDragPosition]="{x: form.value.addressX, y: form.value.addressY}"
+                  (cdkDragEnded)="onDragEnd($event, 'address')"> {{ form.value.address || 'Your Address' }}
+                </div>
+              </div>
+
+
+
+              <!-- Inputs -->
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label>Company Name</label>
+                  <input type="text" formControlName="companyName" class="form-control"
+                    placeholder="Enter your Company name" />
+                </div>
+                <div class="form-group mt-2">
+                  <label>Address</label>
+                  <input type="text" formControlName="address" class="form-control" placeholder="Enter your address" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="row mt-5">
+              <div class="col-md-12 d-flex gap-3">
+                <button type="button" class="btn btn-sm btn-primary" (click)="onSubmit()">
+                  {{ isEdit ? "Update" : "Submit" }}
+                </button>
+                <button type="button" class="btn btn-sm btn-secondary" (click)="closeDialog()">Cancel</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,122 @@
+.container-fuild {
+    height: 100vh !important;
+    overflow-y: auto;
+}
+
+.text-primary {
+    color: #27787F;
+}
+.cursor-pointer{
+    cursor: pointer;
+}
+
+.logo {
+    padding: 0px 0px !important;
+    height: 30px;
+    margin: 35px 0px 0px 25px;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+}
+
+.side-bar {
+    background-color: #FFFFFF;
+    width: calc(227px - 0%) !important;
+    padding: 0px;
+    position: fixed;
+    left: 0px;
+    z-index: 1;
+    height: 100%;
+    // overflow-y: auto;
+}
+
+.menu .nav {
+    display: flow !important;
+    margin-top: 90px;
+
+    .nav-item {
+        padding: 8px 25px;
+        display: flex;
+        color: #27787F;
+        align-items: center;
+        font-family: 'Poppins', sans-serif !important;
+        font-size: 14px !important;
+        font-weight: 550 !important;
+
+        i {
+            height: 25px;
+            width: 25px;
+        }
+
+        span {
+            padding: 0px 5px;
+            .accordion-button {
+                font-size: unset !important;
+            }
+        }
+    }
+}
+
+.drop-down {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+}
+
+.bi {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.w-100 {
+    width: 100% !important;
+}
+
+// SCSS to switch images
+.active {
+    // font-size: 0.9rem !important;
+    font-weight: 500;
+    color: #FFFFFF !important;
+    background: #27787F;
+}
+
+.sub-active {
+    color: #FFFFFF !important;
+    background: #27787F;
+    // font-size: 0.9rem !important;
+}
+
+.sub-menu {
+    position: relative;
+    border-left: 2px solid #FFF;
+    background: #f4fdff;
+}
+
+.sub-nav-item {
+    display: flex;
+    justify-content: start;
+    font-size: 13px;
+    padding: 8px 25px !important;
+}
+
+.body {
+    width: 100%;
+    position: relative;
+    left: 0px;
+    z-index: 1;
+    width: calc(100% - 220px);
+    left: 220px;
+    height: 100vh !important;
+    overflow-y: auto;
+}
+
+.accordion-header {
+    padding: 0px 0px !important;
+}
+
+.accordion-button {
+    padding: 8px 25px !important;
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 550 !important;
+}
